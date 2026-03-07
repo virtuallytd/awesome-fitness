@@ -18,6 +18,8 @@ A list of Loggers / Trackers
 - [Strong](https://www.strong.app) - Strong is the simplest, most intuitive workout tracking experience.
 - [Unbroken](https://www.unbroken-app.com) -	A React-based Progressive Web App for strength & cardio tracking, based on the Tactical Barbell books
 - [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker. No account required.
+- [Unbroken](https://www.unbroken-app.com) -	A React-based Progressive Web App for strength & cardio tracking, based on the Tactical Barbell books	
+- [Bloodboy](https://github.com/mizoloff/bloodboy) - Privacy-first browser-based blood test tracker. Helps track biomarkers with local storage. No account required.
 
 
 ## Books
