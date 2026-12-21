@@ -6,6 +6,7 @@
 ## Contents
 
 - [Trackers](#trackers)
+- [Running calculators](#running-calculators)
 - [Books](#books)
 
 
@@ -17,6 +18,11 @@ A list of Loggers / Trackers
 - [Hevy](https://www.hevyapp.com) - Hevy is a free workout tracker & planner for iOS and Android. Build routines and track progress with friends.
 - [Strong](https://www.strong.app) - Strong is the simplest, most intuitive workout tracking experience.
 - [Unbroken](https://www.unbroken-app.com) -	A React-based Progressive Web App for strength & cardio tracking, based on the Tactical Barbell books	
+
+
+## Running calculators
+
+- [Pace Chart](https://pacechart.org/) - Converts a goal time into mile or kilometer splits and a printable pace band for races from 5K to marathon.
 
 
 ## Books
